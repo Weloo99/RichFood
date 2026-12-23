@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="robots" content="noindex, nofollow">
+<title>Rich Food homepage design, by Digital Choice EG</title>
+<meta name="description" content="See the new Rich Food homepage on a laptop and a phone, in English and Arabic. Scroll, click and try it.">
+<meta property="og:title" content="Rich Food homepage design">
+<meta property="og:description" content="See it on a laptop and a phone, in English and Arabic. Scroll, click and try it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://weloo99.github.io/RichFood/">
+<meta property="og:image" content="https://weloo99.github.io/RichFood/img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@500&amp;display=swap">
+<style>
+:root{--bar:#0B0B0B;--room:#0B0B0B;--line:#333;--soft:#BDBDBD;--dc:#FB5437;--on:#0B0B0B;--gl:linear-gradient(140deg,#FF8A66,#EA573E 48%,#A8321C)}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}[hidden]{display:none!important}
+body{display:flex;flex-direction:column;height:100dvh;background:var(--room);color:#fff;font:500 16px/1.45 Outfit,'IBM Plex Sans Arabic',system-ui,sans-serif}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--dc);outline-offset:2px}
+header{position:relative;z-index:4;flex:none;height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:0 18px;background:var(--bar);border-bottom:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:14px;min-width:0}.who img{width:84px;height:auto;display:block}.who p{padding-left:16px;border-left:1px solid #444}.who p{margin:0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.who b{display:block;font-weight:700;font-size:19px;letter-spacing:-.01em}.who span{color:var(--soft);font-size:14px}
+.mid,.end{display:flex;align-items:center;gap:10px}.end{justify-content:flex-end}
+.seg{display:flex;padding:4px;border-radius:999px;background:#1c1c1c;border:1px solid var(--line)}.seg button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:none;color:var(--soft)}.seg button[aria-pressed=true]{background:#fff;color:#17120f;font-weight:600}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;min-width:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:none;color:#fff;text-decoration:none;white-space:nowrap}.b:hover{background:#262626}.b.sq{padding:0}.b.go{border-radius:12px;background:var(--dc);border-color:var(--dc);color:var(--on);font-weight:600}.b.go:hover{background:#FF8A66;border-color:#FF8A66}.b .tl{display:flex;align-items:center;justify-content:center;width:34px;height:34px;margin-right:-11px;border-radius:8px;background:#151515;color:#fff}
+select.b{appearance:none;padding-inline:16px 34px;background:var(--bar) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23b9b9c0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+main{position:relative;flex:1;min-height:0;display:flex}
+/* Digital Choice: the red glow and the glossy squares from the logo */
+#glow{position:absolute;inset:0;overflow:hidden;background:radial-gradient(62% 90% at 84% 62%,#7A1D0C 0%,rgba(122,29,12,.55) 38%,rgba(11,11,11,0) 78%),#0B0B0B}#glow i{position:absolute;width:var(--w);height:var(--w);right:var(--x);bottom:var(--y);border-radius:22%;background:var(--gl);box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 0 60px rgba(234,87,62,.35);animation:fl 7s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-14px)}}
+#room{position:relative;flex:1;min-width:0;overflow:auto;z-index:1}
+#fit{position:relative;margin:auto}#dev{position:absolute;left:0;top:0;transform-origin:0 0}
+/* laptop */
+.lap{width:1720px;height:982px}.lap .case{position:absolute;left:116px;top:0;width:1488px;height:950px;padding:26px 24px 24px;border-radius:36px 36px 6px 6px;background:#0b0b0c;box-shadow:inset 0 0 0 3px #48484d,0 40px 90px rgba(0,0,0,.5)}
+.lap .cam{position:absolute;left:50%;top:10px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#2b2d33}.lap .foot{position:absolute;left:0;bottom:0;width:100%;height:32px;border-radius:4px 4px 30px 30px;background:linear-gradient(#f0f0f2,#b4b5ba 45%,#7d7e84)}.lap .foot::after{content:"";position:absolute;left:50%;top:0;width:250px;height:13px;margin-left:-125px;border-radius:0 0 13px 13px;background:#8e8f95}
+.lap .scr{width:1440px;height:900px;border-radius:12px 12px 4px 4px}
+/* phone */
+.pho{width:426px;height:880px}.pho .case{position:absolute;inset:0;padding:18px;border-radius:74px;background:#0b0b0c;box-shadow:inset 0 0 0 3px #55555b,0 40px 90px rgba(0,0,0,.5)}.pho .cam,.pho .foot{display:none}
+.pho .scr{width:390px;height:844px;border-radius:56px}.sta{display:none}.pho .sta{position:relative;display:flex;justify-content:space-between;align-items:center;height:50px;padding:6px 30px 0 40px;background:#1C0D08;font:600 16px/1 'Instrument Sans',system-ui,sans-serif}.pho .sta::before{content:"";position:absolute;left:50%;top:11px;width:112px;height:32px;margin-left:-56px;border-radius:20px;background:#000}
+.scr{position:relative;overflow:hidden;background:#1C0D08}.scr iframe{display:block;width:100%;height:100%;border:0;background:#fff}.pho iframe{height:794px}
+#load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(20px/var(--s,1));background:#0B0B0B;font-size:calc(18px/var(--s,1));transition:opacity .4s,visibility .4s}.ready #load{opacity:0;visibility:hidden}
+#load span{display:grid;grid-template-columns:repeat(2,1fr);gap:calc(8px/var(--s,1))}#load i{width:calc(26px/var(--s,1));height:calc(26px/var(--s,1));border-radius:26%;background:var(--gl);animation:pu 1.2s ease-in-out infinite alternate}#load i:nth-child(2){animation-delay:.2s}#load i:nth-child(4){animation-delay:.4s}#load i:nth-child(3){animation-delay:.6s}@keyframes pu{from{opacity:.25;transform:scale(.8)}}
+#tip{position:absolute;z-index:3;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:6px 6px 6px 20px;border-radius:999px;background:#fff;color:#17120f;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.4);max-width:calc(100% - 24px)}#tip .b{color:#17120f;border-color:#c9c5c2}#tip .b:hover{background:#eee}
+@media(max-width:1180px){.o3{display:none}}@media(max-width:980px){header{grid-template-columns:auto auto 1fr}.who p,.o1{display:none}.seg button{padding:0 14px}}
+/* on a real phone the design fills the screen and the tools sit at the bottom */
+@media(max-width:760px),(max-height:480px){
+header{order:2;height:auto;display:flex;justify-content:space-between;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border:0;border-top:1px solid var(--line)}.seg.dv,.o3,.end,.who p{display:none}.who img{width:70px}
+#room{overflow:hidden}#fit,#dev,.case,.scr{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important;border-radius:0!important;transform:none!important;box-shadow:none!important}.sta,.cam,.foot{display:none!important}.scr iframe{height:100%!important}
+#tip{width:max-content}#glow{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="who"><img src="img/dc.webp" alt="Digital Choice" width="420" height="248"><p><b>Rich Food</b><span>Homepage design proposal</span></p></div>
+<div class="mid">
+<div class="seg dv" role="group" aria-label="Screen"><button type="button" data-d="laptop"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.500" y="4" width="13" height="9" rx="1.500"/><path d="M1.500 16h17"/></svg>Laptop</button><button type="button" data-d="phone"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="5.500" y="2" width="9" height="16" rx="2.500"/><path d="M9 15.500h2"/></svg>Phone</button></div>
+<div class="seg" role="group" aria-label="Language"><button type="button" data-l="en">English</button><button type="button" data-l="ar" lang="ar">العربية</button></div>
+</div>
+<div class="end">
+<select class="b o3" id="zoom" aria-label="Zoom"><option value="0">Fit</option><option value=".5">50%</option><option value=".75">75%</option><option value="1">100%</option></select>
+<a class="b go" id="full" href="en.html" target="_blank" rel="noopener" aria-label="Open the full page in a new tab"><span class="o1">Full page</span><span class="tl"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l8-8M5.500 4H12v6.500"/></svg></span></a>
+</div>
+</header>
+<main>
+<div id="glow" aria-hidden="true"><i style="--w:118px;--x:3%;--y:15%"></i><i style="--w:118px;--x:calc(3% + 138px);--y:15%;animation-delay:-3s"></i><i style="--w:118px;--x:calc(3% + 138px);--y:calc(15% - 138px);animation-delay:-5s"></i><i style="--w:118px;--x:calc(3% + 276px);--y:calc(15% - 138px);animation-delay:-1s"></i><i style="--w:58px;--x:calc(3% + 30px);--y:calc(15% + 146px);animation-delay:-4s"></i></div>
+<div id="room"><p id="tip" hidden style="margin:0"><span id="tipt"></span><button class="b" type="button" id="tipx">OK</button></p>
+<div id="fit"><div id="dev" class="lap"><div class="case"><span class="cam"></span><div class="scr"><div class="sta" aria-hidden="true"><span>9:41</span><svg width="62" height="14" viewBox="0 0 62 14" fill="currentColor"><rect x="0" y="9" width="3" height="5" rx="1"/><rect x="5" y="6" width="3" height="8" rx="1"/><rect x="10" y="3" width="3" height="11" rx="1"/><rect x="15" y="0" width="3" height="14" rx="1"/><path d="M35.500 11.500L33 14l-2.500-2.500a3.500 3.500 0 0 1 5 0zM38 8.800l-1.500 1.500a5 5 0 0 0-7 0L28 8.800a7.100 7.100 0 0 1 10 0z"/><rect x="42.500" y="1.500" width="16" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="44.500" y="3.500" width="12" height="7" rx="1.500"/></svg></div><iframe id="f" title="Rich Food homepage design"></iframe><div id="load"><span aria-hidden="true"><i></i><i></i><i></i><i></i></span>Loading the design</div></div></div><span class="foot"></span></div></div></div>
+</main>
+<script>
+(() => {
+const $ = (i) => document.getElementById(i), Q = new URLSearchParams(location.search), small = matchMedia('(max-width: 760px), (max-height: 480px)');
+const SIZE = { laptop: [1720, 982], phone: [426, 880] }, f = $('f'), dev = $('dev');
+let d = small.matches || Q.get('d') === 'phone' ? 'phone' : 'laptop', l = Q.get('l') === 'ar' ? 'ar' : 'en';
+function size() {
+  if (small.matches) { if (d !== 'phone') return show('phone', l); $('fit').style.cssText = dev.style.cssText = ''; return; }
+  const [w, h] = SIZE[d], r = $('room'), s = +$('zoom').value || Math.min((r.clientWidth - 48) / w, (r.clientHeight - 48) / h, 1.15);
+  $('fit').style.cssText = `width:${w * s}px;height:${h * s}px;top:${Math.max(24, (r.clientHeight - h * s) / 2)}px`; dev.style.transform = `scale(${s})`; dev.style.setProperty('--s', s);
+}
+function mark() {
+  document.querySelectorAll('[data-d]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.d === d));
+  document.querySelectorAll('[data-l]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.l === l)); $('full').href = l + '.html';
+}
+function show(nd, nl) { const same = nd === d && nl === l && f.src; d = nd; l = nl; dev.className = (d === 'phone' ? 'pho' : 'lap') + (same ? ' ready' : ''); mark(); if (!same) f.src = l + '.html'; size(); }
+f.addEventListener('load', () => {
+  let w = null; try { if (f.contentDocument.querySelector('[data-sec]')) w = f.contentWindow; } catch {} if (!w) return;
+  l = w.location.pathname.endsWith('ar.html') ? 'ar' : 'en'; mark(); dev.classList.add('ready');
+});
+const hint = () => { $('tip').hidden = true; };
+document.querySelectorAll('[data-d]').forEach((b) => { b.onclick = () => show(b.dataset.d, l); });
+document.querySelectorAll('[data-l]').forEach((b) => { b.onclick = () => show(d, b.dataset.l); });
+$('zoom').onchange = size; $('tipx').onclick = hint; addEventListener('resize', size); show(d, l);
+$('tipt').textContent = small.matches ? 'Scroll and tap. It works like a real website.' : 'Scroll and click inside the screen. It works like a real website.'; $('tip').hidden = false; setTimeout(hint, 9000);
+})();
+</script>
+</body>
+</html>
